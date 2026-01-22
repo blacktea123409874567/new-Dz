@@ -1,0 +1,14 @@
+E:\vs_project\Dz\Dz\bin\Debug\net8.0\Dz.exe
+E:\vs_project\Dz\Dz\bin\Debug\net8.0\Dz.deps.json
+E:\vs_project\Dz\Dz\bin\Debug\net8.0\Dz.runtimeconfig.json
+E:\vs_project\Dz\Dz\bin\Debug\net8.0\Dz.dll
+E:\vs_project\Dz\Dz\bin\Debug\net8.0\Dz.pdb
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.AssemblyInfoInputs.cache
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.AssemblyInfo.cs
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.csproj.CoreCompileInputs.cache
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.dll
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\refint\Dz.dll
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.pdb
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\Dz.genruntimeconfig.cache
+E:\vs_project\Dz\Dz\obj\Debug\net8.0\ref\Dz.dll
